@@ -56,7 +56,3 @@ rakhtbhent/
    - Admin panel: `http://localhost/rakhtbhent/bbdms/admin/`
 
 > **Security note:** This repository preserves an academic/college PHP project built on a classic BloodBank & Donor Management System (`bbdms`) template. Before deploying anywhere publicly, change the default admin credentials, replace `md5` password hashing with `password_hash()`, tighten PDO/error handling, and use environment variables for database credentials.
-
-## Verification Note
-
-A static integrity check was run across all **25 PHP files** confirming balanced `<?php ... ?>` tags and valid `include()` / image paths. Live execution and `php -l` syntax linting require a PHP runtime (not installed on the machine where this repo was prepared).
